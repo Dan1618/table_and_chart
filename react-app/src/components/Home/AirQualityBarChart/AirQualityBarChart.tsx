@@ -23,8 +23,8 @@ interface Indicator {
 
 const INDICATORS: Indicator[] = [
   { key: 'maxPM10', label: 'Max PM10', color: '#88a4bb', unit: 'µg/m³' },
-  { key: 'maxNO2', label: 'Max NO₂', color: '#f4a460', unit: 'µg/m³' },
-  { key: 'maxCO', label: 'Max CO', color: '#7dbb88', unit: 'mg/m³' },
+  { key: 'maxNO2', label: 'Max NO₂', color: '#e6a872ff', unit: 'µg/m³' },
+  { key: 'maxCO', label: 'Max CO', color: '#7dbb88', unit: 'µg/m³' },
 ];
 
 function makeFormatter(unit: string) {
@@ -99,9 +99,7 @@ const AirQualityBarChart = ({ data }: AirQualityBarChartProps) => {
         dataset={dataset}
         yAxis={[{ scaleType: 'band', width: 140, dataKey: 'city' }]}
         xAxis={[{
-          label: selected.size === 1
-            ? `${INDICATORS.find(i => selected.has(i.key))?.label} (${INDICATORS.find(i => selected.has(i.key))?.unit})`
-            : 'Value'
+          label: 'µg/m³'
         }]}
         series={series}
         layout="horizontal"
