@@ -1,22 +1,22 @@
-[readme.md](https://github.com/user-attachments/files/27404481/readme.md)
-##### Reactjs app displaying data about air pollution indicators in chart and table
+#### Reactjs app displaying data about air pollution indicators in chart and table
 tech stack: ReactJS, TypeScript, MUI components, JSS, ExpressJS
 
-##### Installation backend
+#### Installation backend
 `npm install`
 `npm start`
 
-##### Installation frontend
+#### Installation frontend
 `npm install`
 `npm run dev`
+
 go to `http://localhost:5173/`
 
-##### UI:
+#### UI:
 - pick country and year from selects, chart and table should display
 - table is filterable and sortable
 - clicking on element in table will navigate to page with its notes
 
-##### Comments on solution
+#### Comments on solution
 - Using Redux instead of useContext could be a good idea if we assume that the application will grow so it would be more convenient to preserve different kind of state between routing. At this stage adding a state management library would come with some disadvantages like more boilerplate code or another dependency in the app.
 - Minor improvements could be done:
 	- Sorting rows in the chart when sorting table
